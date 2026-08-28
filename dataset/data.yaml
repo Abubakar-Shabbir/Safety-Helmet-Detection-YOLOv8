@@ -1,0 +1,49 @@
+# =============================================================================
+# data.yaml — YOLOv8 dataset configuration
+# Safety Helmet Detection Using YOLOv8 (AIRI Team PITB AI Internship — Task 1)
+# =============================================================================
+#
+# Field explanations (also documented in the notebook and final report):
+#
+#   path  : Absolute root folder of the dataset. Ultralytics resolves
+#           train/val/test relative to this path. Set for Google Colab +
+#           Google Drive as required by the assignment (Phase 6).
+#   train : Relative path (from `path`) to the training images folder.
+#   val   : Relative path (from `path`) to the validation images folder.
+#   test  : Relative path (from `path`) to the test images folder.
+#   names : Mapping of class_id -> class_name. Order MUST match the class
+#           indices used when annotating (0, 1, 2, ...), because YOLO label
+#           files reference classes by index only, not by name.
+#
+# NOTE ON PORTABILITY:
+#   The assignment requires the project to run in Google Colab with Google
+#   Drive mounted, so `path` below points at the Drive location the
+#   notebook clones this repo into by default. It doesn't need to be
+#   hand-edited: the notebook's "Clone or Update the Repository" section
+#   rewrites this `path` field automatically to match wherever the repo
+#   actually landed that session (Drive vs. ephemeral /content storage,
+#   a different Drive account, USE_DRIVE=False, etc.) before training
+#   starts. Running `scripts/*.py` locally works the same way — just pass
+#   `--data` pointing at a `data.yaml` whose `path` matches your checkout
+#   (e.g. `dataset/` for a local run from the repo root).
+#
+# NOTE ON CLASS COUNT (2, not 3):
+#   The project started as a 3-class design (person/helmet/no_helmet) but
+#   the actual dataset source used — Roboflow Universe "Hard Hat Workers"
+#   v3 — only ships 'head' and 'helmet' labels (no 'person' class in that
+#   version). 'head' was remapped to 'no_helmet'. See scripts/
+#   prepare_v3_hardhat_dataset.py and report/final_report.md Section 8
+#   (Dataset Sources) for the full rationale. 2 classes is still within the
+#   assignment's allowed range of 2-5.
+# =============================================================================
+
+path: /content/drive/MyDrive/cv_project/dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+# Class ID -> Class Name (fixed order — do not reorder without re-annotating)
+names:
+  0: helmet
+  1: no_helmet

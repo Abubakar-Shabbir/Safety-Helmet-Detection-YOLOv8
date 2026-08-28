@@ -1,0 +1,22 @@
+# Safety Helmet Detection Using YOLOv8 — dependencies
+# Install with: pip install -r requirements.txt
+# (In Google Colab, only `ultralytics` normally needs an explicit install —
+#  torch, numpy, opencv, matplotlib, pandas and PIL ship preinstalled.)
+
+ultralytics>=8.2.0        # YOLOv8 training / validation / inference
+torch>=2.1.0               # deep learning backend used by ultralytics
+torchvision>=0.16.0
+opencv-python>=4.9.0       # image I/O, drawing boxes, video inference
+numpy>=1.26.0
+pandas>=2.1.0               # results.csv parsing, error-analysis tables
+matplotlib>=3.8.0           # loss curves, class-distribution plots
+seaborn>=0.13.0             # confusion matrix / distribution plots
+Pillow>=10.2.0               # image handling
+PyYAML>=6.0.1                # data.yaml parsing
+tqdm>=4.66.0                 # progress bars in dataset scripts
+
+# Optional — annotation review helper (not required if using Roboflow/CVAT web UI)
+# labelImg>=1.8.6
+
+# Optional — Phase 11 demo (Option A: Streamlit app)
+streamlit>=1.32.0
