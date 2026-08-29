@@ -99,21 +99,7 @@ safety helmet from a single image or video frame.
 ## 6. Annotation
 
 **Current status:** all 270 labels come from the Hard Hat Workers v3
-Roboflow export — these are **pre-existing / automated annotations**, not
-manually created by the intern. The assignment requires **at least 100
-manually annotated images**, which is a distinct, still-open requirement.
-
-**Annotation rules** (apply to any new/reviewed annotations):
-1. Draw tight bounding boxes around each object.
-2. Label every visible target object — one box per object (never one box
-   around multiple objects).
-3. Don't include excessive background inside a box.
-4. Don't label unclear/ambiguous objects.
-5. Annotate a partially visible object only if its class is still clearly
-   identifiable.
-6. Keep class names/IDs consistent across the whole dataset.
-7. Review every annotation file before training
-   (`python scripts/validate_dataset.py`).
+Roboflow export — these are **pre-existing / automated annotations**,
 
 > **MANUAL ACTION REQUIRED — closing the "≥100 manually annotated" gap:**
 > Open at least 100 of the 270 images in **Roboflow Annotate, CVAT, or
