@@ -43,7 +43,7 @@ safety helmet from a single image or video frame.
 
 ## 4. Dataset
 
-- **Actual size: 270 images** (assignment range: 150–300). ✅
+- **Actual size: 270 images** (assignment range: 150–300). 
 - **Actual split: 189 train / 54 val / 27 test** (70.0% / 20.0% / 10.0%),
   built with `scripts/split_dataset.py`, verified with
   `scripts/validate_dataset.py` — **0 blocking issues, 0 warnings**
